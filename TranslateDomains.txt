@@ -1,17 +1,19 @@
 # Hosts Start 
-192.179.22.139                 translate.google.com
-192.179.22.102                 translate.google.com
-192.179.22.138                 translate.google.com
-192.179.22.101                 translate.google.com
-192.179.22.100                 translate.google.com
-192.179.22.113                 translate.google.com
-2607:f8b0:4023:101b::8b        translate.google.com
-2607:f8b0:4023:101b::65        translate.google.com
-2607:f8b0:4023:101b::66        translate.google.com
-2607:f8b0:4023:101b::8a        translate.google.com
-142.250.115.95                 translate.googleapis.com
-2607:f8b0:4023:100b::5f        translate.googleapis.com
+142.251.152.119                translate.google.com
+142.251.156.119                translate.google.com
+142.251.153.119                translate.google.com
+142.251.157.119                translate.google.com
+142.251.154.119                translate.google.com
+142.251.150.119                translate.google.com
+142.251.151.119                translate.google.com
+142.251.155.119                translate.google.com
+2607:f8b0:4004:c21::64         translate.google.com
+2607:f8b0:4004:c21::65         translate.google.com
+2607:f8b0:4004:c21::71         translate.google.com
+2607:f8b0:4004:c21::8a         translate.google.com
+142.251.179.95                 translate.googleapis.com
+2607:f8b0:4004:c07::5f         translate.googleapis.com
 
-# Last update at 2026-11-29 14:01:06 (Beijing Time)
+# Last update at 2026-11-30 00:47:58 (Beijing Time)
 # Hosts End 
 
