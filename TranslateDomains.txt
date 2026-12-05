@@ -1,16 +1,16 @@
 # Hosts Start 
-142.251.157.119                translate.google.com
+142.251.151.119                translate.google.com
+142.251.156.119                translate.google.com
+142.251.152.119                translate.google.com
+142.251.154.119                translate.google.com
 142.251.155.119                translate.google.com
 142.251.153.119                translate.google.com
-142.251.156.119                translate.google.com
-142.251.154.119                translate.google.com
+142.251.157.119                translate.google.com
 142.251.150.119                translate.google.com
-142.251.152.119                translate.google.com
-142.251.151.119                translate.google.com
-2607:f8b0:400a:800::200e       translate.google.com
-142.251.46.74                  translate.googleapis.com
-2607:f8b0:400e:c0a::5f         translate.googleapis.com
+2607:f8b0:400a:802::200e       translate.google.com
+142.251.45.138                 translate.googleapis.com
+2607:f8b0:400a:803::200a       translate.googleapis.com
 
-# Last update at 2026-12-05 00:42:18 (Beijing Time)
+# Last update at 2026-12-05 10:18:46 (Beijing Time)
 # Hosts End 
 
