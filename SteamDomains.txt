@@ -1,50 +1,45 @@
 # Hosts Start 
 # No resolution for kamaihd.net kamaihd.net
-104.103.127.20                 steamgames.com
-104.103.127.20                 steampowered.com
-184.30.152.223                 steamcommunity.com
-23.1.255.198                   cdn.steampowered.com
-23.1.255.200                   cdn.steampowered.com
-184.30.150.77                  api.steampowered.com
-184.30.150.73                  api.steampowered.com
-184.30.150.75                  api.steampowered.com
-184.30.150.78                  api.steampowered.com
-184.30.150.74                  api.steampowered.com
-184.30.150.84                  api.steampowered.com
-184.30.150.72                  api.steampowered.com
-184.30.150.85                  api.steampowered.com
-23.1.255.200                   cdn.steampowered.com
-23.1.255.198                   cdn.steampowered.com
-23.49.139.199                  help.steampowered.com
+23.60.37.156                   steamgames.com
+23.60.37.156                   steampowered.com
+23.38.168.240                  steamcommunity.com
+23.220.161.9                   cdn.steampowered.com
+23.220.161.18                  cdn.steampowered.com
+23.223.242.76                  api.steampowered.com
+23.223.242.82                  api.steampowered.com
+23.223.242.74                  api.steampowered.com
+23.220.161.9                   cdn.steampowered.com
+23.220.161.18                  cdn.steampowered.com
+23.60.61.18                    help.steampowered.com
 # No resolution for steampoweredmedia.com steampoweredmedia.com
-23.53.122.77                   cdn.steamcommunity.com
-23.53.122.78                   cdn.steamcommunity.com
-23.219.78.205                  media.steampowered.com
-23.219.78.199                  media.steampowered.com
-184.30.154.118                 store.steampowered.com
-23.1.255.206                   cdn.akamai.steamstatic.com
-23.1.255.209                   cdn.akamai.steamstatic.com
-23.1.255.208                   cdn.store.steampowered.com
-23.1.255.203                   cdn.store.steampowered.com
+23.220.251.155                 cdn.steamcommunity.com
+23.220.251.138                 cdn.steamcommunity.com
+23.219.160.108                 media.steampowered.com
+23.219.160.105                 media.steampowered.com
+23.38.170.128                  store.steampowered.com
+23.219.160.108                 cdn.akamai.steamstatic.com
+23.219.160.105                 cdn.akamai.steamstatic.com
+23.219.160.100                 cdn.store.steampowered.com
+23.219.160.115                 cdn.store.steampowered.com
+36.156.81.201                  store.st.dl.bscstorage.net
+36.156.81.207                  store.st.dl.bscstorage.net
+36.156.81.210                  store.st.dl.bscstorage.net
+36.156.81.202                  store.st.dl.bscstorage.net
 36.156.81.205                  store.st.dl.bscstorage.net
 36.156.81.200                  store.st.dl.bscstorage.net
 36.156.81.209                  store.st.dl.bscstorage.net
 36.156.81.195                  store.st.dl.bscstorage.net
 36.156.81.198                  store.st.dl.bscstorage.net
-36.156.81.201                  store.st.dl.bscstorage.net
-36.156.81.207                  store.st.dl.bscstorage.net
-36.156.81.210                  store.st.dl.bscstorage.net
-36.156.81.202                  store.st.dl.bscstorage.net
-104.103.127.20                 storefront.steampowered.com
+23.60.37.156                   storefront.steampowered.com
 67.211.78.196                  store.st.dl.pinyuncloud.com
 67.211.78.196                  media.st.dl.pinyuncloud.com
-23.1.255.208                   store.akamai.steamstatic.com
-23.1.255.203                   store.akamai.steamstatic.com
-23.44.175.68                   steamcommunity-a.akamaihd.net
-23.44.175.77                   steamcommunity-a.akamaihd.net
-23.1.255.207                   community.akamai.steamstatic.com
-23.1.255.204                   community.akamai.steamstatic.com
+23.219.160.115                 store.akamai.steamstatic.com
+23.219.160.100                 store.akamai.steamstatic.com
+23.219.160.104                 steamcommunity-a.akamaihd.net
+23.219.160.117                 steamcommunity-a.akamaihd.net
+23.219.160.104                 community.akamai.steamstatic.com
+23.219.160.117                 community.akamai.steamstatic.com
 
-# Last update at 2026-12-08 12:52:40 (Beijing Time)
+# Last update at 2026-12-09 04:05:39 (Beijing Time)
 # Hosts End 
 
