@@ -1,45 +1,47 @@
 # Hosts Start 
 # No resolution for kamaihd.net kamaihd.net
-23.40.174.97                   steamgames.com
-23.40.174.97                   steampowered.com
-184.30.152.223                 steamcommunity.com
-23.213.175.18                  cdn.steampowered.com
-23.213.175.8                   cdn.steampowered.com
-184.30.150.214                 api.steampowered.com
-184.30.150.210                 api.steampowered.com
-184.30.150.209                 api.steampowered.com
-184.30.150.206                 api.steampowered.com
-23.213.175.8                   cdn.steampowered.com
-23.213.175.18                  cdn.steampowered.com
-23.49.139.199                  help.steampowered.com
+23.201.165.71                  steamgames.com
+23.201.165.71                  steampowered.com
+23.209.49.39                   steamcommunity.com
+23.15.3.71                     cdn.steampowered.com
+23.15.3.82                     cdn.steampowered.com
+23.66.101.75                   api.steampowered.com
+23.66.101.82                   api.steampowered.com
+23.66.101.68                   api.steampowered.com
+23.66.101.79                   api.steampowered.com
+23.66.101.81                   api.steampowered.com
+23.66.101.70                   api.steampowered.com
+23.15.3.82                     cdn.steampowered.com
+23.15.3.71                     cdn.steampowered.com
+69.192.25.144                  help.steampowered.com
 # No resolution for steampoweredmedia.com steampoweredmedia.com
-23.53.122.77                   cdn.steamcommunity.com
-23.53.122.78                   cdn.steamcommunity.com
-23.219.78.48                   media.steampowered.com
-23.219.78.46                   media.steampowered.com
-184.30.154.118                 store.steampowered.com
-23.219.78.48                   cdn.akamai.steamstatic.com
-23.219.78.46                   cdn.akamai.steamstatic.com
-23.219.78.48                   cdn.store.steampowered.com
-23.219.78.36                   cdn.store.steampowered.com
+23.15.3.78                     cdn.steamcommunity.com
+23.15.3.76                     cdn.steamcommunity.com
+23.223.247.212                 media.steampowered.com
+23.223.247.210                 media.steampowered.com
+23.205.10.142                  store.steampowered.com
+23.223.247.210                 cdn.akamai.steamstatic.com
+23.223.247.212                 cdn.akamai.steamstatic.com
+23.223.247.202                 cdn.store.steampowered.com
+23.223.247.217                 cdn.store.steampowered.com
+150.138.37.45                  store.st.dl.bscstorage.net
+221.178.86.53                  store.st.dl.bscstorage.net
 36.155.101.17                  store.st.dl.bscstorage.net
 183.201.232.50                 store.st.dl.bscstorage.net
 150.138.37.53                  store.st.dl.bscstorage.net
 221.178.86.52                  store.st.dl.bscstorage.net
 36.155.101.18                  store.st.dl.bscstorage.net
 183.201.232.51                 store.st.dl.bscstorage.net
-150.138.37.45                  store.st.dl.bscstorage.net
-221.178.86.53                  store.st.dl.bscstorage.net
-23.40.174.97                   storefront.steampowered.com
+23.201.165.71                  storefront.steampowered.com
 67.211.78.196                  store.st.dl.pinyuncloud.com
 67.211.78.196                  media.st.dl.pinyuncloud.com
-23.46.228.134                  store.akamai.steamstatic.com
-23.46.228.137                  store.akamai.steamstatic.com
-23.46.228.143                  steamcommunity-a.akamaihd.net
-23.46.228.135                  steamcommunity-a.akamaihd.net
-23.46.228.135                  community.akamai.steamstatic.com
-23.46.228.143                  community.akamai.steamstatic.com
+23.15.3.69                     store.akamai.steamstatic.com
+23.15.3.73                     store.akamai.steamstatic.com
+23.15.3.76                     steamcommunity-a.akamaihd.net
+23.15.3.78                     steamcommunity-a.akamaihd.net
+23.223.247.205                 community.akamai.steamstatic.com
+23.223.247.222                 community.akamai.steamstatic.com
 
-# Last update at 2026-12-14 11:44:37 (Beijing Time)
+# Last update at 2026-12-15 04:30:36 (Beijing Time)
 # Hosts End 
 
