@@ -16,21 +16,21 @@
 # No resolution for #substrate.office.com #substrate.office.com
 # No resolution for #storage.live.com #storage.live.com
 # No resolution for #api.onedrive.com #api.onedrive.com
-172.179.80.7                   arc.msn.com
+20.99.129.183                  arc.msn.com
 # No resolution for #skydrive.wns.windows.com #skydrive.wns.windows.com
 # No resolution for #onedrive.live.com #onedrive.live.com
 # No resolution for #config.teams.microsoft.com #config.teams.microsoft.com
 # No resolution for feedback.microsoft-hohm.com feedback.microsoft-hohm.com
 150.171.28.10                  search.msn.com
 150.171.27.10                  search.msn.com
-2620:1ec:33:1::10              search.msn.com
 2620:1ec:33::10                search.msn.com
+2620:1ec:33:1::10              search.msn.com
 # No resolution for a.ads1.msn.com a.ads1.msn.com
 # No resolution for a.ads2.msn.com a.ads2.msn.com
 # No resolution for a.rad.msn.com a.rad.msn.com
 # No resolution for ac3.msn.com ac3.msn.com
-150.171.27.10                  ads.msn.com
 150.171.28.10                  ads.msn.com
+150.171.27.10                  ads.msn.com
 # No resolution for ads1.msn.com ads1.msn.com
 # No resolution for b.ads1.msn.com b.ads1.msn.com
 # No resolution for b.rad.msn.com b.rad.msn.com
@@ -41,7 +41,7 @@
 150.171.110.147                g.msn.com
 2603:1061:14:192::1            g.msn.com
 129.151.218.5                  h1.msn.com
-131.253.33.203                 live.rads.msn.com
+204.79.197.203                 live.rads.msn.com
 204.79.197.203                 preview.msn.com
 # No resolution for rad.msn.com rad.msn.com
 # No resolution for schemas.microsoft.akadns.net schemas.microsoft.akadns.net
@@ -49,7 +49,7 @@
 207.68.166.254                 survey.watson.microsoft.com
 135.233.45.220                 watson.microsoft.com
 2603:1030:10:1e::28f           watson.microsoft.com
-4.153.29.52                    ars.smartscreen.microsoft.com
+13.91.96.185                   ars.smartscreen.microsoft.com
 # No resolution for az361816.vo.msecnd.net az361816.vo.msecnd.net
 # No resolution for az512334.vo.msecnd.net az512334.vo.msecnd.net
 69.192.44.4                    blob.weather.microsoft.com
@@ -58,79 +58,71 @@
 2600:1409:9800:1a8c::29a7      cdn.content.prod.cms.msn.com
 2600:1409:9800:1a87::29a7      cdn.content.prod.cms.msn.com
 # No resolution for #cdn.onenote.net #cdn.onenote.net
-23.218.185.152                 choice.microsoft.com
+184.28.149.79                  choice.microsoft.com
 # No resolution for choice.microsoft.com.nsatc.net choice.microsoft.com.nsatc.net
-20.59.87.227                   client.wns.windows.com
-2603:1030:a07:a::400           client.wns.windows.com
+20.59.87.226                   client.wns.windows.com
+2603:1030:a07:a::402           client.wns.windows.com
 # No resolution for client-s.gateway.messenger.live.com client-s.gateway.messenger.live.com
-150.171.110.147                clientconfig.passport.net
-2603:1061:14:192::1            clientconfig.passport.net
-20.201.192.98                  device.auth.xboxlive.com
+23.210.216.226                 clientconfig.passport.net
+23.210.216.219                 clientconfig.passport.net
+2600:1409:9800:ef::17d8:938f   clientconfig.passport.net
+2600:1409:9800:ef::17d8:9383   clientconfig.passport.net
+40.90.8.153                    device.auth.xboxlive.com
 # No resolution for dmd.metaservices.microsoft.com dmd.metaservices.microsoft.com
 131.107.255.255                dns.msftncsi.com
 fd3e:4f5a:5b81::1              dns.msftncsi.com
 # No resolution for feedback.microsoft-hohm.com feedback.microsoft-hohm.com
 157.55.129.21                  feedback.search.microsoft.com
 134.170.185.70                 feedback.windows.com
-23.44.175.70                   img-s-msn-com.akamaized.net
-23.44.175.76                   img-s-msn-com.akamaized.net
-2600:1409:9800:1f::1735:7a86   img-s-msn-com.akamaized.net
-2600:1409:9800:1f::1735:7a87   img-s-msn-com.akamaized.net
-2600:1409:9800:1f::1735:7a99   img-s-msn-com.akamaized.net
-2600:1409:9800:1f::1735:7a9a   img-s-msn-com.akamaized.net
-2600:1409:9800:1f::1735:7a84   img-s-msn-com.akamaized.net
-4.149.160.182                  licensing.mp.microsoft.com
+23.56.109.204                  img-s-msn-com.akamaized.net
+23.56.109.209                  img-s-msn-com.akamaized.net
+2600:1406:4e00:2c::173e:3688   img-s-msn-com.akamaized.net
+2600:1406:4e00:2c::173e:368c   img-s-msn-com.akamaized.net
+20.3.0.251                     licensing.mp.microsoft.com
 # No resolution for #officeclient.microsoft.com #officeclient.microsoft.com
-23.11.232.48                   oneclient.sfx.ms
-23.11.232.103                  oneclient.sfx.ms
-23.11.232.38                   oneclient.sfx.ms
-23.11.232.7                    oneclient.sfx.ms
-23.11.232.24                   oneclient.sfx.ms
-23.11.232.179                  oneclient.sfx.ms
-23.11.232.177                  oneclient.sfx.ms
-23.11.232.53                   oneclient.sfx.ms
-2600:1406:4e00:604::17d3:b16b  oneclient.sfx.ms
-2600:1406:4e00:603::17d3:b18d  oneclient.sfx.ms
+23.220.75.202                  oneclient.sfx.ms
+23.220.75.200                  oneclient.sfx.ms
+2600:1406:4e00:8::17dc:4bca    oneclient.sfx.ms
+2600:1406:4e00:8::17dc:4bc8    oneclient.sfx.ms
 # No resolution for pti.store.microsoft.com pti.store.microsoft.com
-20.70.246.20                   query.prod.cms.rt.microsoft.com
+20.231.239.246                 query.prod.cms.rt.microsoft.com
 20.236.44.162                  query.prod.cms.rt.microsoft.com
-2603:1030:c02:8::14            query.prod.cms.rt.microsoft.com
+2603:1030:20e:3::23c           query.prod.cms.rt.microsoft.com
 2603:1010:3:3::5b              query.prod.cms.rt.microsoft.com
-13.68.233.9                    register.cdpcs.microsoft.com
-142.251.33.198                 s0.2mdn.net
+20.72.150.55                   register.cdpcs.microsoft.com
+142.250.69.166                 s0.2mdn.net
 2607:f8b0:400a:808::2006       s0.2mdn.net
-150.171.27.10                  search.msn.com
 150.171.28.10                  search.msn.com
-2620:1ec:33::10                search.msn.com
+150.171.27.10                  search.msn.com
 2620:1ec:33:1::10              search.msn.com
-23.62.132.9                    settings-ssl.xboxlive.com
-2600:1409:9800:1a89::57        settings-ssl.xboxlive.com
+2620:1ec:33::10                search.msn.com
+184.28.148.8                   settings-ssl.xboxlive.com
 2600:1409:9800:1a87::57        settings-ssl.xboxlive.com
-142.251.46.70                  static.2mdn.net
-2607:f8b0:400a:801::2006       static.2mdn.net
-23.62.134.47                   store-images.s-microsoft.com
+2600:1409:9800:1a8d::57        settings-ssl.xboxlive.com
+142.250.73.70                  static.2mdn.net
+2607:f8b0:400a:802::2006       static.2mdn.net
+184.28.149.191                 store-images.s-microsoft.com
 2600:1409:9800:1a85::3114      store-images.s-microsoft.com
 2600:1409:9800:1a83::3114      store-images.s-microsoft.com
-23.205.30.178                  storeedgefd.dsx.mp.microsoft.com
-2600:1409:9800:1a89::4106      storeedgefd.dsx.mp.microsoft.com
-2600:1409:9800:1a88::4106      storeedgefd.dsx.mp.microsoft.com
+69.192.46.106                  storeedgefd.dsx.mp.microsoft.com
 2600:1409:9800:1a86::4106      storeedgefd.dsx.mp.microsoft.com
+2600:1409:9800:1a89::4106      storeedgefd.dsx.mp.microsoft.com
 150.171.110.147                support.microsoft.com
 2603:1061:14:192::1            support.microsoft.com
-23.204.21.44                   tile-service.weather.microsoft.com
+69.192.44.4                    tile-service.weather.microsoft.com
 168.61.215.74                  time.windows.com
 207.46.223.94                  tk2.plt.msn.com
-52.228.161.161                 urs.smartscreen.microsoft.com
-172.178.160.26                 wdcp.microsoft.com
-48.211.73.55                   wdcpalt.microsoft.com
-131.253.33.200                 win10-trt.msedge.net
-13.107.22.200                  win10-trt.msedge.net
+40.118.171.167                 urs.smartscreen.microsoft.com
+48.211.71.196                  wdcp.microsoft.com
+48.211.71.201                  wdcpalt.microsoft.com
+204.79.197.200                 win10-trt.msedge.net
+13.107.21.200                  win10-trt.msedge.net
 2620:1ec:c11::200              win10-trt.msedge.net
 # No resolution for wscont.apps.microsoft.com wscont.apps.microsoft.com
-23.11.232.36                   www.msftconnecttest.com
-23.11.232.40                   www.msftconnecttest.com
-23.44.175.77                   www.msftncsi.com
-23.44.175.80                   www.msftncsi.com
+23.220.75.216                  www.msftconnecttest.com
+23.220.75.200                  www.msftconnecttest.com
+23.56.109.209                  www.msftncsi.com
+23.56.109.196                  www.msftncsi.com
 13.107.21.200                  a-0001.a-msedge.net
 204.79.197.200                 a-0001.a-msedge.net
 131.253.33.200                 a-0001.dc-msedge.net
@@ -189,8 +181,8 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 # No resolution for cs1.wpc.v0cdn.net cs1.wpc.v0cdn.net
 # No resolution for db3aqu.atdmt.com db3aqu.atdmt.com
 # No resolution for db3wns2011111.wns.windows.com db3wns2011111.wns.windows.com
-20.59.87.227                   db5.wns.windows.com
-2603:1030:a07:a::400           db5.wns.windows.com
+20.59.87.226                   db5.wns.windows.com
+2603:1030:a07:a::402           db5.wns.windows.com
 # No resolution for db5sch101100122.wns.windows.com db5sch101100122.wns.windows.com
 # No resolution for db5sch101100127.wns.windows.com db5sch101100127.wns.windows.com
 # No resolution for db5sch101100831.wns.windows.com db5sch101100831.wns.windows.com
@@ -437,20 +429,18 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 65.52.100.7                    df.telemetry.microsoft.com
 134.170.52.151                 diagnostics.support.microsoft.com
 # No resolution for ec.atdmt.com ec.atdmt.com
-23.53.122.151                  ecn.dev.virtualearth.net
-23.53.122.147                  ecn.dev.virtualearth.net
-23.53.122.139                  ecn.dev.virtualearth.net
-2600:1409:9800:1f::1735:7a8b   ecn.dev.virtualearth.net
-2600:1409:9800:1f::1735:7a93   ecn.dev.virtualearth.net
-2600:1409:9800:1f::1735:7a97   ecn.dev.virtualearth.net
-13.69.239.69                   eu.vortex.data.microsoft.com
+23.56.109.209                  ecn.dev.virtualearth.net
+23.56.109.196                  ecn.dev.virtualearth.net
+2600:1406:3a00:3::17c0:e496    ecn.dev.virtualearth.net
+2600:1406:3a00:3::17c0:e491    ecn.dev.virtualearth.net
+74.144.159.194                 eu.vortex.data.microsoft.com
 204.79.197.203                 flex.msn.com
-184.27.86.132                  fs.microsoft.com
-2600:1409:3c00:58d::40dc       fs.microsoft.com
-2600:1409:3c00:583::40dc       fs.microsoft.com
+69.192.46.87                   fs.microsoft.com
+2600:1409:9800:1a86::40dc      fs.microsoft.com
+2600:1409:9800:1a8b::40dc      fs.microsoft.com
 150.171.110.147                g.msn.com
 2603:1061:14:192::1            g.msn.com
-72.145.35.106                  geo-prod.do.dsp.mp.microsoft.com
+72.145.35.99                   geo-prod.do.dsp.mp.microsoft.com
 173.222.224.145                geover-prod.do.dsp.mp.microsoft.com
 129.151.218.5                  h1.msn.com
 129.151.218.5                  h2.msn.com
@@ -465,48 +455,48 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 2603:1061:14:192::1            i1.services.social.microsoft.com
 9.234.208.81                   inference.location.live.net
 # No resolution for lb1.www.ms.akadns.net lb1.www.ms.akadns.net
-131.253.33.203                 live.rads.msn.com
+204.79.197.203                 live.rads.msn.com
 104.254.151.36                 m.adnxs.com
 104.254.148.251                m.adnxs.com
-104.254.151.60                 m.adnxs.com
-104.254.151.68                 m.adnxs.com
-104.254.151.69                 m.adnxs.com
 104.254.148.252                m.adnxs.com
+104.254.151.68                 m.adnxs.com
 104.254.150.241                m.adnxs.com
-20.42.73.29                    mobile.pipe.aria.microsoft.com
+104.254.151.69                 m.adnxs.com
+104.254.151.60                 m.adnxs.com
+74.151.238.128                 mobile.pipe.aria.microsoft.com
 204.79.197.197                 msedge.net
 # No resolution for msntest.serving-sys.com msntest.serving-sys.com
-135.234.160.244                oca.telemetry.microsoft.com
-2603:1030:10:1e::28c           oca.telemetry.microsoft.com
-76.223.54.146                  pre.footprintpredict.com
+135.234.160.246                oca.telemetry.microsoft.com
+2603:1030:10:1e::28e           oca.telemetry.microsoft.com
 13.248.169.48                  pre.footprintpredict.com
+76.223.54.146                  pre.footprintpredict.com
 204.79.197.203                 preview.msn.com
-23.53.122.134                  redir.metaservices.microsoft.com
-23.53.122.151                  redir.metaservices.microsoft.com
+23.56.109.203                  redir.metaservices.microsoft.com
+23.56.109.196                  redir.metaservices.microsoft.com
 65.52.100.91                   reports.wes.df.telemetry.microsoft.com
-74.146.52.184                  secure.adnxs.com
-74.146.52.208                  secure.adnxs.com
-74.146.52.36                   secure.adnxs.com
-74.146.52.165                  secure.adnxs.com
-74.146.52.51                   secure.adnxs.com
-74.146.52.213                  secure.adnxs.com
-74.146.52.187                  secure.adnxs.com
-74.146.52.145                  secure.adnxs.com
-20.59.153.15                   secure.adnxs.com
-74.146.52.206                  secure.adnxs.com
-74.146.52.48                   secure.adnxs.com
-74.146.52.177                  secure.adnxs.com
-23.43.51.132                   secure.flashtalking.com
-23.43.51.135                   secure.flashtalking.com
+104.254.151.69                 secure.adnxs.com
+104.254.151.36                 secure.adnxs.com
+104.254.150.241                secure.adnxs.com
+104.254.148.251                secure.adnxs.com
+104.254.151.68                 secure.adnxs.com
+104.254.148.252                secure.adnxs.com
+104.254.151.60                 secure.adnxs.com
+23.212.62.208                  secure.flashtalking.com
+23.212.62.197                  secure.flashtalking.com
+23.212.62.206                  secure.flashtalking.com
+23.212.62.211                  secure.flashtalking.com
+23.212.62.201                  secure.flashtalking.com
+23.212.62.207                  secure.flashtalking.com
+23.212.62.215                  secure.flashtalking.com
 65.52.100.92                   services.wes.df.telemetry.microsoft.com
 20.157.112.45                  settings-sandbox.data.microsoft.com
-85.210.193.152                 settings-win.data.microsoft.com
+40.84.85.40                    settings-win.data.microsoft.com
 20.157.217.78                  settings-win-ppe.data.microsoft.com
-40.84.85.40                    settings.data.microsoft.com
+85.210.193.152                 settings.data.microsoft.com
 # No resolution for sn3301-c.1drv.com sn3301-c.1drv.com
 # No resolution for sn3301-e.1drv.com sn3301-e.1drv.com
 # No resolution for sn3301-g.1drv.com sn3301-g.1drv.com
-172.178.160.26                 spynet2.microsoft.com
+172.178.160.17                 spynet2.microsoft.com
 172.178.160.17                 spynetalt.microsoft.com
 65.52.100.94                   sqm.df.telemetry.microsoft.com
 65.55.252.93                   sqm.telemetry.microsoft.com
@@ -514,40 +504,38 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 150.171.110.147                storecatalogrevocation.storequality.microsoft.com
 2603:1061:14:192::1            storecatalogrevocation.storequality.microsoft.com
 207.68.166.254                 survey.watson.microsoft.com
-23.53.122.139                  t0.ssl.ak.dynamic.tiles.virtualearth.net
-23.53.122.151                  t0.ssl.ak.dynamic.tiles.virtualearth.net
-23.53.122.147                  t0.ssl.ak.dynamic.tiles.virtualearth.net
-2600:1409:3c00:9::172c:af49    t0.ssl.ak.dynamic.tiles.virtualearth.net
-2600:1409:3c00:9::172c:af4c    t0.ssl.ak.dynamic.tiles.virtualearth.net
-23.53.122.139                  t0.ssl.ak.tiles.virtualearth.net
-23.53.122.151                  t0.ssl.ak.tiles.virtualearth.net
-23.53.122.147                  t0.ssl.ak.tiles.virtualearth.net
-2600:1409:3c00:9::172c:af49    t0.ssl.ak.tiles.virtualearth.net
-2600:1409:3c00:9::172c:af4c    t0.ssl.ak.tiles.virtualearth.net
+23.56.109.209                  t0.ssl.ak.dynamic.tiles.virtualearth.net
+23.56.109.196                  t0.ssl.ak.dynamic.tiles.virtualearth.net
+2600:1406:3a00:3::17c0:e491    t0.ssl.ak.dynamic.tiles.virtualearth.net
+2600:1406:3a00:3::17c0:e496    t0.ssl.ak.dynamic.tiles.virtualearth.net
+23.56.109.196                  t0.ssl.ak.tiles.virtualearth.net
+23.56.109.209                  t0.ssl.ak.tiles.virtualearth.net
+2600:1406:3a00:3::17c0:e496    t0.ssl.ak.tiles.virtualearth.net
+2600:1406:3a00:3::17c0:e491    t0.ssl.ak.tiles.virtualearth.net
 20.118.138.130                 telecommand.telemetry.microsoft.com
 65.52.100.9                    telemetry.microsoft.com
 20.76.201.171                  telemetry.microsoft.com
-13.91.222.61                   telemetry.urs.microsoft.com
+172.183.192.109                telemetry.urs.microsoft.com
 40.77.226.13                   test.activity.windows.com
-72.154.7.249                   tsfe.trafficshaping.dsp.mp.microsoft.com
-4.207.44.71                    v10.vortex-win.data.microsoft.com
+72.152.5.201                   tsfe.trafficshaping.dsp.mp.microsoft.com
+40.79.163.155                  v10.vortex-win.data.microsoft.com
 32.199.111.110                 version.hybrid.api.here.com
 34.225.112.62                  version.hybrid.api.here.com
 107.23.117.127                 version.hybrid.api.here.com
 20.42.72.130                   vortex-sandbox.data.microsoft.com
-13.69.116.111                  vortex-win.data.microsoft.com
-40.79.150.124                  vortex.data.microsoft.com
+74.151.238.137                 vortex-win.data.microsoft.com
+74.151.238.139                 vortex.data.microsoft.com
 135.233.45.220                 watson.microsoft.com
 2603:1030:10:1e::28f           watson.microsoft.com
 65.52.100.11                   watson.ppe.telemetry.microsoft.com
 135.234.160.246                watson.telemetry.microsoft.com
-2603:1030:210:2c::51f          watson.telemetry.microsoft.com
+2603:1030:10:1e::28e           watson.telemetry.microsoft.com
 # No resolution for web.vortex.data.microsoft.com web.vortex.data.microsoft.com
 65.52.100.93                   wes.df.telemetry.microsoft.com
 20.201.220.14                  win10.ipv6.microsoft.com
 20.201.220.14                  win1710.ipv6.microsoft.com
 204.79.197.197                 www.msedge.net
 
-# Last update at 2026-12-17 04:52:17 (Beijing Time)
+# Last update at 2026-12-17 12:55:34 (Beijing Time)
 # Hosts End 
 
