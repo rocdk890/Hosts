@@ -1,27 +1,30 @@
 # Hosts Start 
 # No resolution for kamaihd.net kamaihd.net
-104.68.112.116                 steamgames.com
-104.68.112.116                 steampowered.com
-23.40.24.240                   steamcommunity.com
-23.44.175.80                   cdn.steampowered.com
-23.44.175.79                   cdn.steampowered.com
-184.30.150.18                  api.steampowered.com
-184.30.150.11                  api.steampowered.com
-184.30.150.7                   api.steampowered.com
-184.30.150.6                   api.steampowered.com
-23.44.175.80                   cdn.steampowered.com
-23.44.175.79                   cdn.steampowered.com
-23.203.226.95                  help.steampowered.com
+2.23.136.4                     steamgames.com
+23.200.171.93                  steampowered.com
+23.48.8.218                    steamcommunity.com
+23.199.55.50                   cdn.steampowered.com
+23.199.55.8                    cdn.steampowered.com
+23.48.203.39                   api.steampowered.com
+23.48.203.45                   api.steampowered.com
+23.48.203.41                   api.steampowered.com
+23.48.203.43                   api.steampowered.com
+23.48.203.44                   api.steampowered.com
+23.48.203.48                   api.steampowered.com
+23.48.203.38                   api.steampowered.com
+23.199.55.8                    cdn.steampowered.com
+23.199.55.50                   cdn.steampowered.com
+23.218.114.217                 help.steampowered.com
 # No resolution for steampoweredmedia.com steampoweredmedia.com
-23.46.228.143                  cdn.steamcommunity.com
-23.46.228.135                  cdn.steamcommunity.com
-23.46.228.142                  media.steampowered.com
-23.46.228.132                  media.steampowered.com
-23.40.26.120                   store.steampowered.com
-23.46.228.76                   cdn.akamai.steamstatic.com
-23.46.228.75                   cdn.akamai.steamstatic.com
-23.46.228.69                   cdn.store.steampowered.com
-23.46.228.77                   cdn.store.steampowered.com
+2.18.67.92                     cdn.steamcommunity.com
+2.18.67.75                     cdn.steamcommunity.com
+2.18.67.72                     media.steampowered.com
+2.18.67.85                     media.steampowered.com
+23.48.10.112                   store.steampowered.com
+2.18.67.85                     cdn.akamai.steamstatic.com
+2.18.67.72                     cdn.akamai.steamstatic.com
+2.18.67.92                     cdn.store.steampowered.com
+2.18.67.77                     cdn.store.steampowered.com
 116.169.180.155                store.st.dl.bscstorage.net
 125.77.161.214                 store.st.dl.bscstorage.net
 101.227.21.28                  store.st.dl.bscstorage.net
@@ -30,16 +33,17 @@
 125.77.161.213                 store.st.dl.bscstorage.net
 101.227.21.27                  store.st.dl.bscstorage.net
 150.138.37.53                  store.st.dl.bscstorage.net
-104.68.112.116                 storefront.steampowered.com
+23.200.171.93                  storefront.steampowered.com
 67.211.78.196                  store.st.dl.pinyuncloud.com
 67.211.78.196                  media.st.dl.pinyuncloud.com
-23.46.228.137                  store.akamai.steamstatic.com
-23.46.228.134                  store.akamai.steamstatic.com
-23.46.228.143                  steamcommunity-a.akamaihd.net
-23.46.228.135                  steamcommunity-a.akamaihd.net
-23.46.228.135                  community.akamai.steamstatic.com
-23.46.228.143                  community.akamai.steamstatic.com
+23.205.106.149                 store.akamai.steamstatic.com
+23.205.106.151                 store.akamai.steamstatic.com
+23.205.106.143                 store.akamai.steamstatic.com
+23.218.216.6                   steamcommunity-a.akamaihd.net
+23.218.216.14                  steamcommunity-a.akamaihd.net
+23.205.106.143                 community.akamai.steamstatic.com
+23.205.106.162                 community.akamai.steamstatic.com
 
-# Last update at 2026-12-20 06:50:26 (Beijing Time)
+# Last update at 2026-12-20 11:56:12 (Beijing Time)
 # Hosts End 
 
